@@ -1,0 +1,6 @@
+Application_ID,Candidate_Name,Email,Resume_Link,Job_Title,Status,Applied_Date
+adf862b702ef4d778046ca966ae53ac4,Ava Patel,ava.patel@example.com,https://example.com/resume/ava,Data Analyst,Pending,2026-06-23
+930771a0e01c461088ff8a4d7407557d,Luis Martinez,luis.martinez@example.com,https://example.com/resume/luis,Business Analyst,Shortlisted,2026-06-24
+f534aabc48b64bd7bc99e7c3988030c8,Maya Chen,maya.chen@example.com,https://example.com/resume/maya,Data Scientist,Rejected,2026-06-25
+610d1caaaed6422d89e352027687109e,Noah Kim,noah.kim@example.com,https://example.com/resume/noah,ML Engineer,Pending,2026-06-26
+4ccb7324d1fa4437af52f8561555cc2d,Zara Singh,zara.singh@example.com,https://example.com/resume/zara,Software Engineer,Shortlisted,2026-06-27
